@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">PersonalEventPlannerJava</string>
+    <string-array name="categories">
+        <item>Work</item>
+        <item>Social</item>
+        <item>Travel</item>
+    </string-array>
+</resources>
